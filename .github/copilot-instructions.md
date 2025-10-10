@@ -1,0 +1,3 @@
+<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
+
+This project is a Python GUI application using PyQt5. Please generate code using PyQt5 widgets and idioms, not Tkinter. Replicate the features, layout, and logic of the provided Tkinter-based Network Utility, but using PyQt5 best practices. All network diagnostic, reporting, and visualization features should be implemented. Use modern, Google Material-inspired UI design where possible.
